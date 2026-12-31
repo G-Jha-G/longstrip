@@ -1,0 +1,8 @@
+Longstrip uses these free components.
+
+ONNX Runtime Web 1.17.3 (ort.js, ort.wasm): MIT License, Copyright (c) Microsoft Corporation
+mp4-muxer 5 (inside index.html): MIT License, Copyright (c) 2023 Vanilagy
+Silueta (cutout-1.bin to cutout-5.bin): a reduced U-2-Net model distributed by the rembg project.
+  U-2-Net: Apache License 2.0, Xuebin Qin et al. rembg: MIT License, Copyright (c) 2020 Daniel Gatis
+Fonts (inside index.html), all under the SIL Open Font License 1.1, except Special Elite, Apache License 2.0:
+  Archivo, DM Sans, Playfair Display, Anton, Caveat, Special Elite, Instrument Serif, La Belle Aurore, Kaushan Script, Space Mono, Syne
